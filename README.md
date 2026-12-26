@@ -2,6 +2,17 @@
 
 hey, i'm nathan. this is what i run every day, including to build my Spider-Man AI. i have a mac and a linux pc with a GPU, and both have mostly the same setup.
 
+## my linux setup
+
+the pc runs [CachyOS](https://cachyos.org), which is Arch with a lot of the setup and speed tuning done for you. the desktop is two projects from the same team:
+
+- [Umbriel](https://github.com/noctalia-dev/umbriel) is the window manager. it handles tiling, animations and effects like blur
+- [Noctalia](https://github.com/noctalia-dev/noctalia) is the desktop shell on top. it makes a color palette from my wallpaper
+
+i wrote a skill that tells my agents to use Noctalia's colors in anything they build for that desktop. so when i change the wallpaper, my terminal, Herdr and Pimantis change with it.
+
+the GPU is also why that pc runs my local models and Hindsight.
+
 ## OMP
 
 [OMP](https://github.com/can1357/oh-my-pi) (oh-my-pi) is the coding agent i use. it runs in the terminal, and i like it because i can use models from different companies in one place and change pretty much anything about it.
@@ -17,9 +28,9 @@ for bigger projects i have a planner agent that splits the work into pieces, and
 
 ## plugins
 
-**Pimantis** is my port of [prismantis](https://github.com/NahumLitvin/prismantis). it draws tables, charts, diagrams and nicer code blocks right in the terminal chat. replies are way easier to read, and i can ask for a diagram and see it without opening anything. my version is still private, so look at prismantis for now.
+[Pimantis](https://github.com/natersalad/pimantis) is my port of [prismantis](https://github.com/NahumLitvin/prismantis). it draws tables, charts, diagrams and nicer code blocks right in the terminal chat. replies are way easier to read, and i can ask for a diagram and see it without opening anything.
 
-**omp-genui** is [pi-genui](https://github.com/chrischriscris/pi-genui) adapted for OMP. the agent can put small interactive things in the chat, like sliders and tabs, when that explains something better than text.
+omp-genui is [pi-genui](https://github.com/chrischriscris/pi-genui) adapted for OMP. the agent can put small interactive things in the chat, like sliders and tabs, when that explains something better than text.
 
 i also have two tiny extensions. one restyles the box i type in (it glows when i type fast, very important). the other names the terminal after the chat, so i can tell my sessions apart.
 
